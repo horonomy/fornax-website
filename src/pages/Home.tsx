@@ -15,8 +15,8 @@ export default function Home() {
           evidence — tool calls, exit codes, transcripts — and checks the
           agent&apos;s own claims against that evidence. No made-up trust
           score. Just <VerdictPill state="VERIFIED" /> or one of four honest
-          alternatives. Available today for coding agents (Claude Code,
-          Codex, opencode).
+          alternatives. Available today for coding agents: Claude Code and
+          Codex, with opencode as an experimental adapter.
         </p>
         <div className="hero__ctas">
           <a
